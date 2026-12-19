@@ -46,7 +46,7 @@
 <section id="engineering" aria-labelledby="engineering-title">
 <p class="eyebrow">Enhancement 1</p>
 <h2 id="engineering-title">Software Design and Engineering</h2>
-<p class="download"><a href="narratives/CS499_Final_Milestone_2_Narrative.docx">Download Software Design and Engineering (Word)</a></p>
+<p class="download"><a href="narratives/CS499_Final%20Milestone%202_Narrative_WencyE.docx">Download Software Design and Engineering (Word)</a></p>
 <h3>Artifact and Portfolio Rationale</h3>
 <p>I first built EventTracker in June 2026 for CS 360 Mobile Architecture and Programming. It is a Java Android app that lets someone create an account, sign in, and manage events stored on the device with SQLite. My experience in project coordination gave me a reason to choose this artifact. Keeping a schedule useful takes more than entering dates. I also need to see what changed, know when to act, and trust that the reminder still matches the plan. This project gives me a familiar problem where I can show how design decisions affect the experience someone actually has.</p>
 <p>In the original app, the edit screen saved directly to SQLite and offered to send an SMS immediately. I kept the add, edit, and delete workflow and rebuilt the work behind it. The editor now collects a start and end time and lets a user choose an optional reminder. The agenda shows that account’s events in start-time order. The save flow warns when a proposed event overlaps another event on the same account and asks whether to continue. A reminder can be requested for the start or a selected interval beforehand.</p>
@@ -79,7 +79,7 @@
 </section><section id="algorithms" aria-labelledby="algorithms-title">
 <p class="eyebrow">Enhancement 2</p>
 <h2 id="algorithms-title">Algorithms and Data Structures</h2>
-<p class="download"><a href="narratives/CS499_Final_Milestone_3_Narrative.docx">Download Algorithms and Data Structures (Word)</a></p>
+<p class="download"><a href="narratives/CS499_Final%20Milestone%203_Narrative_WencyE.docx">Download Algorithms and Data Structures (Word)</a></p>
 <h3>Artifact and Portfolio Rationale</h3>
 <p>I first built EventTracker in June 2026 for CS 360 Mobile Architecture and Programming. It is a Java Android app for creating accounts and managing events in SQLite. I selected it again because scheduling connects my software engineering studies with my project coordination experience and interests in aerospace and agricultural technology. It gives me a practical way to show how I design, test, and evaluate a solution.</p>
 <p>The original CS 360 app had no conflict detector. Milestone 2 added a warning when one proposed event overlaps another. This milestone adds a whole-schedule check. A new Check Schedule button examines the signed-in account’s saved agenda and reports one overlapping pair or confirms that no overlap was found. The existing save-time warning remains. The benchmark compares the two new whole-schedule algorithms.</p>
@@ -114,7 +114,7 @@
 </section><section id="databases" aria-labelledby="databases-title">
 <p class="eyebrow">Enhancement 3</p>
 <h2 id="databases-title">Databases</h2>
-<p class="download"><a href="narratives/CS499_Final_Milestone_4_Narrative.docx">Download Databases (Word)</a></p>
+<p class="download"><a href="narratives/CS499_Final%20Milestone%204_Narrative_WencyE.docx">Download Databases (Word)</a></p>
 <h3>Artifact and Portfolio Rationale</h3>
 <p>I first built EventTracker in June 2026 for CS 360 Mobile Architecture and Programming. It is a Java Android application for managing accounts and events in SQLite. I chose it for the database enhancement because my database coursework showed me how much I enjoy this work. My Otis internship also strengthened my interest in combining software engineering, project coordination, and data analysis. Reliable data storage matters to the agritech, aerospace, and SaaS companies where I hope to apply these skills.</p>
 <p>The original app had shared events, plaintext account passwords, display strings for dates and times, and an upgrade that dropped its tables. Milestone 2 introduced related tables, ownership checks, hashed credentials, transactional saves, and legacy-data isolation to support reminders. Milestone 3 added the schedule checker. I preserve those improvements here and identify the new database work separately: a version-three upgrade, stronger stored-data constraints, an account-specific date-range query, and expanded database validation. This follows my Module One plan to deepen SQLite storage, migration, integrity, and query evaluation.</p>
@@ -160,11 +160,8 @@
 <p>The original application and final enhanced application are complete Android Studio projects. The final version brings together software engineering, scheduling algorithms, and database improvements.</p>
 <div class="source-grid"><div class="source-card"><h3>Original EventTracker</h3><p><a href="https://github.com/PrincessWency/PrincessWency.github.io/tree/main/code/Original_EventTracker">Browse original source code on GitHub</a></p></div><div class="source-card"><h3>Enhanced EventTracker</h3><p><a href="https://github.com/PrincessWency/PrincessWency.github.io/tree/main/code/Enhanced_EventTracker">Browse final enhanced source code on GitHub</a></p></div></div>
 <h3>Application and benchmark packages</h3><ul class="file-list"><li><a href="downloads/CS499_Milestone_4_EventTracker_Artifacts.zip">Download original and final enhanced projects (ZIP)</a></li><li><a href="downloads/CS499_Milestone_3_EventTracker_Artifacts.zip">Download algorithms milestone and benchmark materials (ZIP)</a></li></ul>
-<h3>Word documents</h3><ul class="file-list"><li><a href="assessment/CS499_Professional_Self_Assessment.docx">Professional Self-Assessment (Word)</a></li><li><a href="narratives/CS499_Final_Milestone_2_Narrative.docx">Software Design and Engineering narrative (Word)</a></li><li><a href="narratives/CS499_Final_Milestone_3_Narrative.docx">Algorithms and Data Structures narrative (Word)</a></li><li><a href="narratives/CS499_Final_Milestone_4_Narrative.docx">Databases narrative (Word)</a></li></ul><p class="back"><a href="#top">Back to top</a></p></section>
+<h3>Word documents</h3><ul class="file-list"><li><a href="assessment/CS499_Professional_Self_Assessment.docx">Professional Self-Assessment (Word)</a></li><li><a href="narratives/CS499_Final%20Milestone%202_Narrative_WencyE.docx">Software Design and Engineering narrative (Word)</a></li><li><a href="narratives/CS499_Final%20Milestone%203_Narrative_WencyE.docx">Algorithms and Data Structures narrative (Word)</a></li><li><a href="narratives/CS499_Final%20Milestone%204_Narrative_WencyE.docx">Databases narrative (Word)</a></li></ul><p class="back"><a href="#top">Back to top</a></p></section>
 </main>
 <footer class="shell"><p>Wency M. Ecclesiastre · CS 499 Computer Science Capstone</p><p><a href="https://github.com/PrincessWency/PrincessWency.github.io">Portfolio repository</a> · <a href="https://github.com/PrincessWency">GitHub profile</a></p></footer>
-</body>
-</html>
-  </main>
 </body>
 </html>
